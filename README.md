@@ -1,0 +1,1 @@
+# Simulador-de-Aut-mato-com-Pilha-N-o-Determin-stico-APND-
